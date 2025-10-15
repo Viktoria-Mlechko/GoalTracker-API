@@ -1,0 +1,54 @@
+# Результаты сборки
+bin/
+obj/
+**/[Dd]ebug*/
+**/[Rr]elease*/
+
+# Каталог Visual Studio
+.vs/
+
+# Пользовательские файлы Visual Studio
+*.user
+*.suo
+
+# Логи и временные файлы
+*.log
+[Ll]ogs/
+
+# NuGet пакеты
+*.nupkg
+packages/
+
+# Entity Framework
+*.dbmdl
+
+# Файлы миграций EF
+Migrations/
+
+# Файлы конфигурации окружения
+.env
+*.env
+
+# Docker
+**/docker-compose*.yml
+.dockerignore
+
+# Тестовые результаты
+TestResults/
+*.trx
+
+# Резервные файлы редактора
+*~
+*.swp
+
+# IDE и редакторы
+.idea/
+*.code-workspace
+.vscode/
+
+# MacOS и Windows служебные файлы
+.DS_Store
+Thumbs.db
+
+# Папки инструментов
+node_modules/
